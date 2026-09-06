@@ -1,0 +1,27 @@
+#include <stdio.h>
+
+int factorial(int digit)
+{
+    int result = 1;
+    for (int i = 2; i <= digit; i++)
+        result *= i;
+    return result;
+}
+
+int main(void)
+{
+    int n, temp, sum = 0;
+    scanf("%d", &n);
+    temp = n;
+
+    if (temp == 0)
+        sum = factorial(0);
+    while (temp > 0)
+    {
+        sum += factorial(temp % 10);
+        temp /= 10;
+    }
+
+    printf("%s", n >= 0 && sum == n ? "Strong number" : "Not strong number");
+    return 0;
+}
