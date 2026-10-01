@@ -1,0 +1,60 @@
+
+#include <stdio.h>
+
+int main()
+{
+    char str[200];
+    char longest[100];
+    int i = 0, j = 0;
+    int max = 0, len = 0;
+
+    printf("Enter a sentence: ");
+    fgets(str, sizeof(str), stdin);
+
+    while(str[i] != '\0')
+    {
+        if(str[i] != ' ' && str[i] != '\n')
+        {
+            len++;
+        }
+        else
+        {
+            if(len > max)
+            {
+                max = len;
+                j = 0;
+
+                for(int k = i - len; k < i; k++)
+                {
+                    longest[j] = str[k];
+                    j++;
+                }
+
+                longest[j] = '\0';
+            }
+
+            len = 0;
+        }
+
+        i++;
+    }
+
+    // Check the last word
+    if(len > max)
+    {
+        max = len;
+        j = 0;
+
+        for(int k = i - len; k < i; k++)
+        {
+            longest[j] = str[k];
+            j++;
+        }
+
+        longest[j] = '\0';
+    }
+
+    printf("%s", longest);
+
+    return 0;
+}
