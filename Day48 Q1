@@ -7,13 +7,9 @@ int main()
     int i, j, len1 = 0, len2 = 0;
     int found = 0;
 
-    printf("Enter first string: ");
     scanf("%99s", str1);
-
-    printf("Enter second string: ");
     scanf("%99s", str2);
 
-    // Find lengths
     while(str1[len1] != '\0')
         len1++;
 
@@ -26,7 +22,6 @@ int main()
         return 0;
     }
 
-    // Join first string with itself
     for(i = 0; i < len1; i++)
         temp[i] = str1[i];
 
@@ -35,7 +30,6 @@ int main()
 
     temp[i] = '\0';
 
-    // Search second string inside temp
     for(i = 0; i < len1; i++)
     {
         for(j = 0; j < len2; j++)
