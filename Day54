@@ -1,0 +1,10 @@
+#include <stdio.h>
+int main(void) {
+    int n, a[1000], next = 0;
+    if (scanf("%d", &n) != 1 || n < 0 || n > 1000) return 0;
+    for (int i = 0; i < n; i++) scanf("%d", &a[i]);
+    for (int i = 0; i < n; i++) if (a[i] != 0) a[next++] = a[i];
+    while (next < n) a[next++] = 0;
+    for (int i = 0; i < n; i++) printf("%s%d", i ? " " : "", a[i]);
+    return 0;
+}
