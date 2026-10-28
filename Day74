@@ -1,0 +1,11 @@
+#include <stdio.h>
+int main(void) {
+    int a[100][100], rows, cols, target;
+    if (scanf("%d%d", &rows, &cols) != 2 || rows < 0 || cols < 0 || rows > 100 || cols > 100) return 0;
+    for (int r = 0; r < rows; r++) for (int c = 0; c < cols; c++) scanf("%d", &a[r][c]);
+    scanf("%d", &target);
+    int r = 0, c = cols - 1;
+    while (r < rows && c >= 0) { if (a[r][c] == target) { printf("%d,%d", r, c); return 0; } if (a[r][c] > target) c--; else r++; }
+    printf("-1");
+    return 0;
+}
