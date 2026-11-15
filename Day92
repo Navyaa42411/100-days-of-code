@@ -1,0 +1,7 @@
+#include <stdio.h>
+int main(void) {
+    int n; unsigned long long a = 0, b = 1;
+    if (scanf("%d", &n) != 1 || n < 0 || n > 93) return 0;
+    for (int i = 0; i < n; i++) { unsigned long long next = a + b; a = b; b = next; }
+    printf("%llu", a); return 0;
+}
