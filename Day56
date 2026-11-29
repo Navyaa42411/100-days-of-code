@@ -1,0 +1,14 @@
+/* Day 56: Find the second-largest distinct value in an array, or print -1. */
+#include <stdio.h>
+#include <limits.h>
+int main(void) {
+    int n, x, largest = INT_MIN, second = INT_MIN, hasSecond = 0;
+    if (scanf("%d", &n) != 1 || n <= 0 || n > 1000) return 0;
+    for (int i = 0; i < n; i++) {
+        scanf("%d", &x);
+        if (x > largest) { if (i > 0) second = largest, hasSecond = 1; largest = x; }
+        else if (x < largest && (!hasSecond || x > second)) second = x, hasSecond = 1;
+    }
+    if (hasSecond) printf("%d", second); else printf("-1");
+    return 0;
+}

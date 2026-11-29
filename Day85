@@ -1,0 +1,9 @@
+/* Day 85: Sort the characters in an input line by their character codes. */
+#include <stdio.h>
+#include <string.h>
+int main(void) {
+    char s[1000]; if (!fgets(s, sizeof(s), stdin)) return 0;
+    size_t n = strlen(s); if (n && s[n - 1] == '\n') n--;
+    for (size_t i = 0; i < n; i++) for (size_t j = i + 1; j < n; j++) if ((unsigned char)s[j] < (unsigned char)s[i]) { char t = s[i]; s[i] = s[j]; s[j] = t; }
+    s[n] = '\0'; printf("%s", s); return 0;
+}

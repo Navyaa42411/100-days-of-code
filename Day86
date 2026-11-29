@@ -1,0 +1,10 @@
+/* Day 86: Check whether two lines are anagrams, ignoring spaces and letter case. */
+#include <stdio.h>
+#include <ctype.h>
+int main(void) {
+    int freq[256] = {0}, ch;
+    while ((ch = getchar()) != EOF && ch != '\n') if (!isspace((unsigned char)ch)) freq[(unsigned char)tolower((unsigned char)ch)]++;
+    while ((ch = getchar()) != EOF && ch != '\n') if (!isspace((unsigned char)ch)) freq[(unsigned char)tolower((unsigned char)ch)]--;
+    for (int i = 0; i < 256; i++) if (freq[i]) { printf("Not anagrams"); return 0; }
+    printf("Anagrams"); return 0;
+}

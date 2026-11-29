@@ -1,0 +1,11 @@
+/* Day 58: Rotate an array right by k positions. Input: n, values, then k. */
+#include <stdio.h>
+int main(void) {
+    int n, k, a[1000], temp[1000];
+    if (scanf("%d", &n) != 1 || n < 0 || n > 1000) return 0;
+    for (int i = 0; i < n; i++) scanf("%d", &a[i]);
+    if (scanf("%d", &k) != 1) return 0;
+    if (n > 0) { k %= n; if (k < 0) k += n; for (int i = 0; i < n; i++) temp[(i + k) % n] = a[i]; }
+    for (int i = 0; i < n; i++) printf("%s%d", i ? " " : "", temp[i]);
+    return 0;
+}

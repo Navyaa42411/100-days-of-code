@@ -1,0 +1,4 @@
+/* Day 95: Use recursive binary search on a sorted array; print the index or -1. */
+#include <stdio.h>
+int search(int a[], int left, int right, int key) { if (left > right) return -1; int mid = left + (right - left) / 2; if (a[mid] == key) return mid; return a[mid] > key ? search(a, left, mid - 1, key) : search(a, mid + 1, right, key); }
+int main(void) { int n, a[1000], key; if (scanf("%d", &n) != 1 || n < 0 || n > 1000) return 0; for (int i = 0; i < n; i++) scanf("%d", &a[i]); scanf("%d", &key); printf("%d", search(a, 0, n - 1, key)); return 0; }

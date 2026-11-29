@@ -1,0 +1,8 @@
+/* Day 70: Print the sum of each row in a matrix. Input rows, columns, then values. */
+#include <stdio.h>
+int main(void) {
+    int rows, cols, x;
+    if (scanf("%d%d", &rows, &cols) != 2 || rows < 0 || cols < 0 || rows > 100 || cols > 100) return 0;
+    for (int r = 0; r < rows; r++) { long long sum = 0; for (int c = 0; c < cols; c++) { scanf("%d", &x); sum += x; } printf("%s%lld", r ? " " : "", sum); }
+    return 0;
+}

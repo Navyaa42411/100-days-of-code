@@ -1,0 +1,11 @@
+/* Day 61: Merge two sorted arrays into one sorted sequence. Input: n, values, m, values. */
+#include <stdio.h>
+int main(void) {
+    int n, m, a[1000], b[1000], i = 0, j = 0, first = 1;
+    if (scanf("%d", &n) != 1 || n < 0 || n > 1000) return 0;
+    for (int k = 0; k < n; k++) scanf("%d", &a[k]);
+    if (scanf("%d", &m) != 1 || m < 0 || m > 1000) return 0;
+    for (int k = 0; k < m; k++) scanf("%d", &b[k]);
+    while (i < n || j < m) { int v = j == m || (i < n && a[i] <= b[j]) ? a[i++] : b[j++]; printf("%s%d", first ? "" : " ", v); first = 0; }
+    return 0;
+}

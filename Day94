@@ -1,0 +1,4 @@
+/* Day 94: Calculate base raised to a non-negative integer exponent recursively. */
+#include <stdio.h>
+long long power(long long base, int exponent) { return exponent == 0 ? 1 : base * power(base, exponent - 1); }
+int main(void) { long long base; int exponent; if (scanf("%lld%d", &base, &exponent) != 2 || exponent < 0 || exponent > 63) return 0; printf("%lld", power(base, exponent)); return 0; }

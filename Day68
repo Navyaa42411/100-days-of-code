@@ -1,0 +1,11 @@
+/* Day 68: Find the maximum profit from one buy and one later sell. */
+#include <stdio.h>
+int main(void) {
+    int n, price, minPrice;
+    long long best = 0;
+    if (scanf("%d", &n) != 1 || n <= 0) return 0;
+    scanf("%d", &minPrice);
+    for (int i = 1; i < n; i++) { scanf("%d", &price); if ((long long)price - minPrice > best) best = (long long)price - minPrice; if (price < minPrice) minPrice = price; }
+    printf("%lld", best);
+    return 0;
+}

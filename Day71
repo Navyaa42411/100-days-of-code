@@ -1,0 +1,15 @@
+/* Day 71: Print a matrix in clockwise spiral order. */
+#include <stdio.h>
+int main(void) {
+    int a[100][100], rows, cols, top, bottom, left, right, first = 1;
+    if (scanf("%d%d", &rows, &cols) != 2 || rows < 0 || cols < 0 || rows > 100 || cols > 100) return 0;
+    for (int r = 0; r < rows; r++) for (int c = 0; c < cols; c++) scanf("%d", &a[r][c]);
+    top = 0; bottom = rows - 1; left = 0; right = cols - 1;
+    while (top <= bottom && left <= right) {
+        for (int c = left; c <= right; c++) printf("%s%d", first ? "" : " ", a[top][c]), first = 0; top++;
+        for (int r = top; r <= bottom; r++) printf("%s%d", first ? "" : " ", a[r][right]), first = 0; right--;
+        if (top <= bottom) { for (int c = right; c >= left; c--) printf("%s%d", first ? "" : " ", a[bottom][c]), first = 0; bottom--; }
+        if (left <= right) { for (int r = bottom; r >= top; r--) printf("%s%d", first ? "" : " ", a[r][left]), first = 0; left++; }
+    }
+    return 0;
+}

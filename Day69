@@ -1,0 +1,10 @@
+/* Day 69: Find the sum of the main diagonal of an n by n matrix. */
+#include <stdio.h>
+int main(void) {
+    int n, x;
+    long long sum = 0;
+    if (scanf("%d", &n) != 1 || n < 0 || n > 100) return 0;
+    for (int r = 0; r < n; r++) for (int c = 0; c < n; c++) { scanf("%d", &x); if (r == c) sum += x; }
+    printf("%lld", sum);
+    return 0;
+}

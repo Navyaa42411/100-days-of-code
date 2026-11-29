@@ -1,0 +1,9 @@
+/* Day 72: Rotate an n by n matrix 90 degrees clockwise. */
+#include <stdio.h>
+int main(void) {
+    int n, a[100][100];
+    if (scanf("%d", &n) != 1 || n < 0 || n > 100) return 0;
+    for (int r = 0; r < n; r++) for (int c = 0; c < n; c++) scanf("%d", &a[r][c]);
+    for (int r = 0; r < n; r++) { for (int c = 0; c < n; c++) printf("%s%d", c ? " " : "", a[n - 1 - c][r]); if (r + 1 < n) putchar('\n'); }
+    return 0;
+}
