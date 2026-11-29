@@ -1,4 +1,3 @@
-/* Day 84: Remove repeated characters, keeping the first occurrence of each. */
 #include <stdio.h>
 int main(void) {
     int seen[256] = {0}, ch;

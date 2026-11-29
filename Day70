@@ -1,4 +1,3 @@
-/* Day 70: Print the sum of each row in a matrix. Input rows, columns, then values. */
 #include <stdio.h>
 int main(void) {
     int rows, cols, x;

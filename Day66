@@ -1,4 +1,3 @@
-/* Day 66: Determine whether the array contains two values whose sum is target. */
 #include <stdio.h>
 int main(void) {
     int n, a[1000], target, found = 0;

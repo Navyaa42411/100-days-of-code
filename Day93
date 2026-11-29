@@ -1,4 +1,3 @@
-/* Day 93: Find the greatest common divisor using recursion. */
 #include <stdio.h>
 int gcd(int a, int b) { return b == 0 ? (a < 0 ? -a : a) : gcd(b, a % b); }
 int main(void) { int a, b; if (scanf("%d%d", &a, &b) != 2) return 0; printf("%d", gcd(a, b)); return 0; }

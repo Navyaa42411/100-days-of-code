@@ -1,4 +1,3 @@
-/* Day 63: Print each distinct array value followed by its frequency. */
 #include <stdio.h>
 int main(void) {
     int n, a[1000], used[1000] = {0};

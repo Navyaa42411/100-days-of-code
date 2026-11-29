@@ -1,4 +1,3 @@
-/* Day 72: Rotate an n by n matrix 90 degrees clockwise. */
 #include <stdio.h>
 int main(void) {
     int n, a[100][100];

@@ -1,4 +1,3 @@
-/* Day 85: Sort the characters in an input line by their character codes. */
 #include <stdio.h>
 #include <string.h>
 int main(void) {

@@ -1,4 +1,3 @@
-/* Day 79: Check whether an input line is a palindrome. */
 #include <stdio.h>
 #include <string.h>
 int main(void) {

@@ -1,4 +1,3 @@
-/* Day 73: Print the transpose of a rectangular matrix. */
 #include <stdio.h>
 int main(void) {
     int a[100][100], rows, cols;

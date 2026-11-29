@@ -1,4 +1,3 @@
-/* Day 68: Find the maximum profit from one buy and one later sell. */
 #include <stdio.h>
 int main(void) {
     int n, price, minPrice;

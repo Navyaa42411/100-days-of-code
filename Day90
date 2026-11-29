@@ -1,4 +1,3 @@
-/* Day 90: Count non-overlapping occurrences of a pattern in a text line. */
 #include <stdio.h>
 #include <string.h>
 int main(void) {

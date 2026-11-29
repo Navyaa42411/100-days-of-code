@@ -1,4 +1,3 @@
-/* Day 87: Print the longest word in a sentence; if tied, print the first. */
 #include <stdio.h>
 #include <ctype.h>
 #include <string.h>

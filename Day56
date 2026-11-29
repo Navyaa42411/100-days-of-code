@@ -1,4 +1,3 @@
-/* Day 56: Find the second-largest distinct value in an array, or print -1. */
 #include <stdio.h>
 #include <limits.h>
 int main(void) {

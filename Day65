@@ -1,4 +1,3 @@
-/* Day 65: Print the first value that appears more than once, or -1. */
 #include <stdio.h>
 int main(void) {
     int n, a[1000], duplicate = 0, found = 0;

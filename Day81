@@ -1,4 +1,3 @@
-/* Day 81: Count the words in an input line. */
 #include <stdio.h>
 #include <ctype.h>
 int main(void) {

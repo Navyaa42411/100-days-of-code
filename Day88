@@ -1,4 +1,3 @@
-/* Day 88: Reverse the order of words in a sentence, preserving each word. */
 #include <stdio.h>
 #include <string.h>
 int main(void) {

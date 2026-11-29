@@ -1,4 +1,3 @@
-/* Day 61: Merge two sorted arrays into one sorted sequence. Input: n, values, m, values. */
 #include <stdio.h>
 int main(void) {
     int n, m, a[1000], b[1000], i = 0, j = 0, first = 1;

@@ -1,4 +1,3 @@
-/* Day 83: Print the first non-repeating character in a line, or -1 if none exists. */
 #include <stdio.h>
 int main(void) {
     char s[1000]; int freq[256] = {0}, i = 0, ch;

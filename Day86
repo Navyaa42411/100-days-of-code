@@ -1,4 +1,3 @@
-/* Day 86: Check whether two lines are anagrams, ignoring spaces and letter case. */
 #include <stdio.h>
 #include <ctype.h>
 int main(void) {

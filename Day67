@@ -1,4 +1,3 @@
-/* Day 67: Find the largest sum of any contiguous subarray. */
 #include <stdio.h>
 int main(void) {
     int n, x;
