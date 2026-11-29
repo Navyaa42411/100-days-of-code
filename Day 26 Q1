@@ -1,0 +1,16 @@
+/* Print the pattern: 5 / 45 / 345 / 2345 / 12345. */
+#include <stdio.h>
+
+int main(void)
+{
+    for (int row = 1; row <= 5; row++)
+    {
+        for (int space = 1; space <= 5 - row; space++)
+            putchar(' ');
+        for (int value = 6 - row; value <= 5; value++)
+            printf("%d", value);
+        if (row < 5)
+            putchar('\n');
+    }
+    return 0;
+}

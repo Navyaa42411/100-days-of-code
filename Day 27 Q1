@@ -1,0 +1,15 @@
+/* Print a diamond pattern with star rows of 1, 3, 5, 7, 9, 7, 5, 3, and 1. */
+#include <stdio.h>
+
+int main(void)
+{
+    for (int row = 1; row <= 9; row++)
+    {
+        int stars = row <= 5 ? 2 * row - 1 : 2 * (10 - row) - 1;
+        for (int i = 0; i < stars; i++)
+            putchar('*');
+        if (row < 9)
+            putchar('\n');
+    }
+    return 0;
+}
