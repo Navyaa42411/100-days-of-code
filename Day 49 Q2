@@ -1,0 +1,29 @@
+
+#include <stdio.h>
+
+int main()
+{
+    char str[100];
+    int i = 0, start = 0, last;
+
+    fgets(str, sizeof(str), stdin);
+
+    // Find the starting position of the surname
+    while(str[i] != '\0' && str[i] != '\n')
+    {
+        if(str[i] == ' ')
+        {
+            printf("%c.", str[start]);
+            start = i + 1;
+        }
+        i++;
+    }
+
+    // Print the surname in full
+    for(i = start; str[i] != '\0' && str[i] != '\n'; i++)
+    {
+        printf("%c", str[i]);
+    }
+
+    return 0;
+}
