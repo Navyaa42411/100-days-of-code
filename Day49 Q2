@@ -1,0 +1,28 @@
+#include <stdio.h>
+int main()
+{
+    char str[100];
+    int i = 0, start, last;
+
+    fgets(str, sizeof(str), stdin);
+
+    while(str[i] != '\0' && str[i] != '\n')
+    {
+        if(str[i] == ' ')
+        {
+            printf("%c.", str[start]);
+            start = i + 1;
+        }
+
+        i++;
+    }
+    last = start;
+
+    while(str[i - 1] != ' ' && i > start)
+        i--;
+
+    for(int j = i; str[j] != '\0' && str[j] != '\n'; j++)
+        printf("%c", str[j]);
+
+    return 0;
+}
