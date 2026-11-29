@@ -1,0 +1,4 @@
+#include <stdio.h>
+int a[1000];
+void quicksort(int low, int high) { int i = low, j = high, pivot = a[low + (high - low) / 2]; while (i <= j) { while (a[i] < pivot) i++; while (a[j] > pivot) j--; if (i <= j) { int t = a[i]; a[i++] = a[j]; a[j--] = t; } } if (low < j) quicksort(low, j); if (i < high) quicksort(i, high); }
+int main(void) { int n; if (scanf("%d", &n) != 1 || n < 0 || n > 1000) return 0; for (int i = 0; i < n; i++) scanf("%d", &a[i]); if (n > 1) quicksort(0, n - 1); for (int i = 0; i < n; i++) printf("%s%d", i ? " " : "", a[i]); return 0; }
