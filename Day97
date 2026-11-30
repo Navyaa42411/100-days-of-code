@@ -1,2 +1,0 @@
-#include <stdio.h>
-int main(void) { int n, a[1000]; if (scanf("%d", &n) != 1 || n < 0 || n > 1000) return 0; for (int i = 0; i < n; i++) scanf("%d", &a[i]); for (int i = 0; i < n; i++) { int min = i; for (int j = i + 1; j < n; j++) if (a[j] < a[min]) min = j; int t = a[i]; a[i] = a[min]; a[min] = t; } for (int i = 0; i < n; i++) printf("%s%d", i ? " " : "", a[i]); return 0; }
